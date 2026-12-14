@@ -60,5 +60,10 @@ bukkit {
     }
 }
 
+// relocate adventure so it doesn't clash with the adventure version bundled in Paper
+shadowJar {
+    relocate 'net.kyori', 'com.guflimc.treasurechests.shaded.net.kyori'
+}
+
 // I want it nice like that
 generateBukkitPluginDescription.group = "minecraft"
